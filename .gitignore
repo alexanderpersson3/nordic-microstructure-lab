@@ -11,7 +11,8 @@ data/raw/
 data/interim/
 *.parquet
 *.csv
-!data/sample/*.csv
+!data/sample/**/*.csv
+!tests/fixtures/**/*.csv
 
 # Artifacts
 *.log

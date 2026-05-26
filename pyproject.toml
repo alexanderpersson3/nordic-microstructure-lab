@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nordic-microstructure-lab"
+version = "0.1.0"
+description = "Simulator-backed market-making + execution lab with crypto-L2 proxy data."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Alexander Persson" }]
+keywords = ["finance", "market-making", "microstructure", "limit-order-book", "avellaneda-stoikov"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dynamic = ["dependencies"]
+
+[project.scripts]
+microlab = "microstructure_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/alexanderpersson/nordic-microstructure-lab"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: integration tests against live Coinbase L2 endpoint (skipped by default)",
+]
+addopts = "-ra -q -m 'not slow'"

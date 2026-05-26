@@ -1,5 +1,13 @@
-numpy
-pandas
-matplotlib
-websocket-client
-# ABIDES: install from source — https://github.com/abides-sim/abides
+# Runtime deps for nordic-microstructure-lab. Pins per PORTFOLIO_POLICY.md §4.
+# ABIDES is a roadmap item, installed from source separately; the MVP uses
+# crypto L2 snapshots (Coinbase REST) + a synthetic generator for tests.
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+requests==2.32.3
+matplotlib==3.9.3
+click==8.1.7
+pydantic==2.10.4
+
+# Dev / test
+pytest==8.3.4
