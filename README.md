@@ -236,7 +236,7 @@ pytest -m slow               # +1 live Coinbase L2 snapshot test
 
 ---
 
-*Built to the standards in [`PORTFOLIO_POLICY.md`](../PORTFOLIO_POLICY.md):
+*Engineering standards:
 permissive code (MIT), public data first (Coinbase L2, no key),
 benchmarked (constant-spread is the named baseline), honest about
 calibration limits, no claim that exceeds the evidence.*
