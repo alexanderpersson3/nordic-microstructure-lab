@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Data (keep raw data out of git; document how to fetch it instead)
+data/raw/
+data/interim/
+*.parquet
+*.csv
+!data/sample/*.csv
+
+# Artifacts
+*.log
+.cache/
+dist/
+build/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

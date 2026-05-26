@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+websocket-client
+# ABIDES: install from source — https://github.com/abides-sim/abides
